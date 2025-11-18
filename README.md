@@ -215,3 +215,20 @@ Efficient querying (Joins, Aggregations, Indexes)
 Proper database design (Normalization)
 
 Safe concurrent operations (Locks, Transactions, Triggers)
+
+
+
+-- Resources
+
+
+
+Here are direct resource links in  Resources section:
+
+PostgreSQL Documentation – https://www.postgresql.org/docs/
+
+CID Properties in DBMS – https://www.yugabyte.com/key-concepts/acid-properties/
+
+CAP Theorem in DBMS – https://www.geeksforgeeks.org/dbms/the-cap-theorem-in-dbms/
+
+Overview of Indexes in PostgreSQL – https://www.enterprisedb.com/postgres-tutorials/overview-postgresql-indexes
+
